@@ -5,13 +5,12 @@
 <script src="react-dom.js"></script>
 <script src="js/three.min.js"></script>
 
+http://threejs.org/docs/index.html#Manual/Introduction/Creating_a_scene
 <div id="objectprops">
 	<div id="posx"></div>
 	<div id="posy"></div>
 	<div id="posz"></div>
 </div>
-
-http://threejs.org/docs/index.html#Manual/Introduction/Creating_a_scene
 
 <script>
 var App = React.createClass({
@@ -31,5 +30,5 @@ var App = React.createClass({
 	ReactDOM.render(React.createElement(App,{obj:cube,params:'position.x'}), document.getElementById('posx'));
 	ReactDOM.render(React.createElement(App,{obj:cube,params:'position.y'}), document.getElementById('posy'));
 	ReactDOM.render(React.createElement(App,{obj:cube,params:'position.z'}), document.getElementById('posz'));
-
+<script>
 ```
